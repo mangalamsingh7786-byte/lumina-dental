@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Dental",
+  "description": "Fullscreen hero landing page for Lumina Dental clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
